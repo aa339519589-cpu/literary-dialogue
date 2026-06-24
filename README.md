@@ -18,6 +18,14 @@
 3. 选择模型，调整系统提示词
 4. 开始对话
 
+## 在线访问
+
+部署到 GitHub Pages 后即可通过以下地址访问：
+
+```
+https://aa339519589-cpu.github.io/literary-dialogue/
+```
+
 ## 许可
 
 MIT
