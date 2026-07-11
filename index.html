@@ -213,6 +213,7 @@
         .chat-header .title {
             font-size: 1rem;
             font-weight: 600;
+            font-style: italic;
             letter-spacing: 2px;
         }
 
@@ -234,12 +235,15 @@
         }
 
         .chat-messages:empty::after {
-            content: '等候你的言语，如一页未启的信笺……';
+            content: '等候你的言语，如一页未启的信笺……\a\a在下方落笔，絮语便至。';
             color: var(--text-secondary);
             font-style: italic;
             opacity: 0.5;
             font-size: 0.92rem;
             letter-spacing: 1px;
+            white-space: pre-line;
+            text-align: center;
+            line-height: 1.8;
         }
 
         .message {
@@ -460,6 +464,7 @@
 
             <div class="form-footer">
                 <small>密钥仅保存在浏览器本地，不会上传至其他服务器</small>
+                <div style="margin-top:8px;opacity:0.4;font-size:0.65rem;font-family:var(--font-sans);">絮语 · v1.0 · 墨痕初落 · 已部署</div>
             </div>
         </div>
 
